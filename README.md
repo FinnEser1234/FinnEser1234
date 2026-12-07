@@ -21,7 +21,7 @@
 
 ---
 
-### 👋 Über mich
+### Über mich
 
 ```java
 public class FinnEser {
@@ -33,19 +33,19 @@ public class FinnEser {
 }
 ```
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,ts,html,css,maven,idea,vscode,git,github,docker,php&theme=dark&perline=12" />
 </p>
 
-### 🎨 Design & Media
+### Design & Media
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=figma,ps,ai,pr,ae&theme=dark" />
 </p>
 
-### 🚀 Projekte
+### Projekte
 
 | Projekt | Beschreibung | Tech |
 |---|---|---|
@@ -54,7 +54,7 @@ public class FinnEser {
 | [**WebSockets**](https://github.com/FinnEser1234/WebSockets) | WebSocket-Projekt in Java | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | [**Portfolio**](https://finneser1234.github.io) | Meine persönliche Website | ![TS](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
 
@@ -70,7 +70,7 @@ public class FinnEser {
 
 </div>
 
-### 🐍 Contribution Snake
+### Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/output/snake-dark.svg" />
