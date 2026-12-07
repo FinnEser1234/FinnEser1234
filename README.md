@@ -58,13 +58,13 @@ public class FinnEser {
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/Name/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
 
-<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" height="180" />
-<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" height="180" />
+<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/Name/profile-summary-card-output/github_dark/1-repos-per-language.svg" height="180" />
+<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/Name/profile-summary-card-output/github_dark/2-most-commit-language.svg" height="180" />
 
-<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/main/profile-summary-card-output/github_dark/3-stats.svg" height="180" />
-<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/main/profile-summary-card-output/github_dark/4-productive-time.svg" height="180" />
+<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/Name/profile-summary-card-output/github_dark/3-stats.svg" height="180" />
+<img src="https://raw.githubusercontent.com/FinnEser1234/FinnEser1234/Name/profile-summary-card-output/github_dark/4-productive-time.svg" height="180" />
 
 <img src="https://streak-stats.demolab.com?user=FinnEser1234&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" />
 
