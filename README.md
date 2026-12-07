@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5b21b6,100:a855f7&height=220&section=header&text=Finn%20Eser&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Softwareentwicklung%20%26%20Medientechnik%20%C2%B7%20HTL%20Leonding&descAlignY=60&descSize=18&animation=fadeIn" />
+<img width="100%" src="./assets/header.svg" />
 
 <div align="center">
 
@@ -79,4 +79,4 @@ public class FinnEser {
 </picture>
 
 <!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:5b21b6,100:0d1117&height=120&section=footer" />
+<img width="100%" src="./assets/footer.svg" />
